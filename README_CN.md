@@ -11,6 +11,7 @@
 [![Swift](https://img.shields.io/badge/Swift-Native%20AppKit%20%2F%20SwiftUI-F05138?logo=swift&logoColor=white)](Package.swift)
 [![GitHub Release](https://img.shields.io/github/v/release/puson/NovaDisplay?include_prereleases&label=Release)](https://github.com/puson/NovaDisplay/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/puson/NovaDisplay?style=social)](https://github.com/puson/NovaDisplay/stargazers)
+[![LINUX DO](https://img.shields.io/badge/社区交流-LINUX%20DO-1E88E5?logo=discourse&logoColor=white)](https://linux.do/)
 
 [English](README.md) | **简体中文**
 
@@ -175,6 +176,10 @@ novadisplay reset
 | **27D1U** (4K 60Hz) | DP 2 / Type-C | ✅ | ✅ (原生 DDC) | ✅ | ✅ (原生 HDR) |
 
 ---
+
+## 社区交流与致谢
+
+- 感谢 [**LINUX DO**](https://linux.do/) 社区（真诚、友善、团结、专业）对开源分享的支持与鼓励，欢迎各位佬友前往 [LINUX DO](https://linux.do/) 交流使用体验与反馈建议！
 
 ## 参与贡献与支持
 
