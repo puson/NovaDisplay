@@ -11,6 +11,7 @@
 [![Swift](https://img.shields.io/badge/Swift-Native%20AppKit%20%2F%20SwiftUI-F05138?logo=swift&logoColor=white)](Package.swift)
 [![GitHub Release](https://img.shields.io/github/v/release/puson/NovaDisplay?include_prereleases&label=Release)](https://github.com/puson/NovaDisplay/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/puson/NovaDisplay?style=social)](https://github.com/puson/NovaDisplay/stargazers)
+[![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-1E88E5?logo=discourse&logoColor=white)](https://linux.do/)
 
 **English** | [简体中文](README_CN.md)
 
@@ -177,6 +178,10 @@ Tested personally and by the community — feel free to submit your monitor via 
 | **27D1U** (4K 60Hz) | DP 2 / Type-C | ✅ | ✅ (DDC) | ✅ | ✅ (Native HDR) |
 
 ---
+
+## Community & Acknowledgments
+
+- Special thanks to the [**LINUX DO**](https://linux.do/) community for the open-source spirit, feedback, and discussions. Welcome to join the conversation on [LINUX DO](https://linux.do/)!
 
 ## Contributing & Support
 
